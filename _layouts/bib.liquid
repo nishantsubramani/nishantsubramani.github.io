@@ -25,12 +25,14 @@
           <abbr class="badge rounded w-100">{{ entry.abbr }}</abbr>
         {% endif %}
       {% endif %}
-      {%- if entry.workshop -%}
-        <abbr class="badge rounded w-100" style="background-color: #86C5DA; color: white;">{{ entry.workshop }}</abbr>
-      {% endif %}
-      {%- if entry.workshop_two -%}
-        <abbr class="badge rounded w-100" style="background-color: #86C5DA; color: white;">{{ entry.workshop_two }}</abbr>
-      {% endif %}
+      {%- if page.permalink == '/publications/' -%}
+        {%- if entry.workshop -%}
+          <abbr class="badge rounded w-100" style="background-color: #86C5DA; color: white;">{{ entry.workshop }}</abbr>
+        {% endif %}
+        {%- if entry.workshop_two -%}
+          <abbr class="badge rounded w-100" style="background-color: #86C5DA; color: white;">{{ entry.workshop_two }}</abbr>
+        {% endif %}
+      {%- endif -%}
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
           <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
@@ -189,8 +191,15 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
+    {% comment %} Citation counts come from _data/citations.yml (bin/update_citations.py) and show only on the publications page. {% endcomment %}
+    {% assign entry_citations = site.data.citations.papers[entry.key] %}
     <div class="periodical">
-      {{ periodical | strip }}
+      {{ periodical | strip -}}
+      {%- if page.permalink == '/publications/' and entry_citations and entry_citations > 0 -%}
+        <span class="citation-count">
+          · {{ entry_citations }} citation{% if entry_citations != 1 %}s{% endif -%}
+        </span>
+      {%- endif %}
     </div>
     <div class="periodical">
       {{ entry.note | strip }}

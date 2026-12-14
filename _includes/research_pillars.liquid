@@ -1,0 +1,19 @@
+<div class="research-pillars" id="research">
+  {% for pillar in site.data.research %}
+    <div class="research-pillar">
+      <img src="{{ pillar.image | prepend: '/assets/img/research/' | relative_url }}" alt="{{ pillar.alt }}" loading="lazy">
+      <h3>{{ pillar.title }}</h3>
+      <ul>
+        {% for paper in pillar.papers %}
+          <li>
+            <a href="{{ paper.url }}">{{ paper.title }}</a>
+            {%- if paper.award %}
+              <span title="Award">🏆</span>
+            {%- endif %}
+            <span class="research-venue">{{ paper.venue }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endfor %}
+</div>

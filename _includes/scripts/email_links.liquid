@@ -1,0 +1,13 @@
+{% comment %}
+  Turns <a class="email-link" data-subject="..."> into mailto links. The address is
+  assembled here instead of written in the page source, so simple scrapers don't find it.
+{% endcomment %}
+<script>
+  (function () {
+    const address = ['nishant', 'subramani23'].join('.') + '@' + 'gmail.com';
+    document.querySelectorAll('a.email-link').forEach((link) => {
+      const subject = link.dataset.subject ? '?subject=' + encodeURIComponent(link.dataset.subject) : '';
+      link.href = 'mailto:' + address + subject;
+    });
+  })();
+</script>

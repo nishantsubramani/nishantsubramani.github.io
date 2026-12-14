@@ -8,11 +8,12 @@ middle_name:
 last_name: Subramani
 email:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Nishant Subramani — PhD student working on language model interpretability.
+  Nishant Subramani is a PhD student at CMU's Language Technologies Institute who introduced steering vectors for language models,
+  studying what language models represent internally and turning those representations into tools for control, calibration, and trust.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Nishant Subramani, NLP, mechanisitic interpretability, interpretability, machine learning, academic website
+keywords: Nishant Subramani, NLP, mechanistic interpretability, interpretability, steering vectors, language models, machine learning, academic website
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: prof_pic_color.jpg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -47,7 +48,7 @@ rss_icon: false
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 search_enabled: true
 socials_in_search: true
 bib_search: true
@@ -62,9 +63,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://nishantsubramani.github.io/assets/img/prof_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -95,7 +96,7 @@ pinterest_id: # your pinterest id
 publons_id: # your ID on Publons
 quora_username: # your Quora username
 research_gate_profile: # your profile on ResearchGate
-scholar_userid: x9-p03gAAAAJ&hl=en # your Google Scholar ID
+scholar_userid: x9-p03gAAAAJ # your Google Scholar ID
 scopus_id: # your profile on Scopus
 semanticscholar_id: 34202134 # your Semantic Scholar ID
 spotify_id: # your spotify id
@@ -200,8 +201,9 @@ collections:
 
 announcements:
   enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 10 # leave blank to include all the news in the `_news` folder
+  scrollable: true # adds a vertical scroll bar when there are more than `visible` news items
+  visible: 5 # news items shown on the home page before scrolling
+  limit: 15 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   #enabled: true
@@ -230,6 +232,7 @@ kramdown:
 include: ["_pages"]
 exclude:
   - bin/
+  - CLAUDE.md
   - CONTRIBUTING.md
   - CUSTOMIZE.md
   - Dockerfile
@@ -343,7 +346,7 @@ scholar:
 enable_publication_badges:
   altmetric: true # Altmetric badge (Customization options: https://badge-docs.altmetric.com/index.html)
   dimensions: true # Dimensions badge (Customization options: https://badge.dimensions.ai/)
-  google_scholar: true # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
+  google_scholar: false # Google Scholar badge (counts come from _data/citations.yml instead) (https://scholar.google.com/intl/en/scholar/citations.html)
   inspirehep: true # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
@@ -438,7 +441,7 @@ enable_darkmode: true # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page
 enable_project_categories: false # enables categorization of projects into multiple categories
 enable_medium_zoom: true # enables image zoom feature (as on medium.com)
-enable_progressbar: true # enables a horizontal progress bar linked to the vertical scroll position
+enable_progressbar: false # enables a horizontal progress bar linked to the vertical scroll position
 enable_video_embedding: false # enables video embedding for bibtex entries. If false, the button opens the video link in a new window.
 
 # -----------------------------------------------------------------------------

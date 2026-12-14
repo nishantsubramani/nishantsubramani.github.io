@@ -1,0 +1,45 @@
+<ul class="mentee-list">
+  {% for m in include.mentees %}
+    <li>
+      <div class="mentee-head">
+        {% if m.url -%}
+          <a href="{{ m.url }}">{{ m.name }}</a>
+        {%- else -%}
+          {{- m.name -}}
+        {%- endif %}
+        <span class="mentee-meta">
+          ({{ m.role }}) · {{ m.dates -}}
+          {%- if m.outcome %} → {{ m.outcome }}{% endif %}
+        </span>
+      </div>
+      <div class="mentee-topic">
+        {{ m.topic -}}
+        {%- if m.comentor %}
+          · co-mentored with
+          {% if m.comentor_url -%}
+            <a href="{{ m.comentor_url }}">{{ m.comentor }}</a>
+          {%- else -%}
+            {{- m.comentor -}}
+          {%- endif %}
+        {%- endif %}
+      </div>
+      {% if m.papers %}
+        <ul class="mentee-papers">
+          {% for p in m.papers %}
+            <li>
+              {% if p.url -%}
+                <a href="{{ p.url }}">{{ p.title }}</a>
+              {%- else -%}
+                {{- p.title -}}
+              {%- endif %}
+              <span class="mentee-meta">
+                {{- p.venue -}}
+                {%- if p.note %} ({{ p.note }}){% endif -%}
+              </span>
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

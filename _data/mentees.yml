@@ -1,0 +1,61 @@
+# Mentees, rendered by _pages/mentoring.md. Source: "Mentorship Experience" in assets/pdf/nishantsubramani_cv.pdf.
+# Fields: name, url (optional), role (level and school when mentored), dates, outcome (optional, "where they went next"),
+# comentor (optional), topic, papers (title, venue, url optional, note optional).
+current:
+  - name: Michael Li
+    url: https://ml5885.github.io/
+    role: Undergraduate, CMU
+    dates: Apr 2025 – present
+    outcome: PhD, Northeastern (BauLab)
+    topic: Mechanistic interpretability
+    papers:
+      - title: Model Internal Sleuthing
+        venue: ACL '26
+        url: https://arxiv.org/abs/2506.02132
+      - title: How Much Do Circuits Tell Us?
+        venue: COLM SciFM '26
+        note: oral; Best Paper, CMU LTI SRS
+        url: https://arxiv.org/abs/2605.08348
+      - title: BERTology in the Modern World
+        venue: COLM Interplay '25
+        url: https://openreview.net/forum?id=FqahMD2wY8
+  - name: Themistoklis Nikas
+    url: https://tnikas.github.io/
+    role: PhD student, Boston University
+    dates: Nov 2025 – present
+    comentor: Aaron Mueller
+    comentor_url: https://aaronmueller.github.io/
+    topic: Mechanistic interpretability & confidence estimation
+    papers:
+      - title: Improving Confidence Estimation in Language Models with Linear Representations of Ambiguity
+        venue: COLM ActInterp '26
+        url: https://arxiv.org/abs/2611.11838
+  - name: Alessa Carbo
+    url: https://alessac14.github.io/
+    role: Undergraduate, JHU
+    dates: Mar 2026 – present
+    topic: Mechanistic interpretability
+
+past:
+  - name: Jiarui Liu
+    url: https://jiarui-liu.github.io/
+    role: MIIS → MLT, CMU
+    dates: Mar 2024 – Jun 2025
+    outcome: PhD, CMU LTI
+    topic: Mechanistic interpretability
+    papers:
+      - title: "LLM Microscope: What Model Internals Reveal About Answer Correctness and Context Use"
+        venue: NeurIPS InterpScience '26; COLM Interplay '25
+        url: https://arxiv.org/abs/2510.04013
+  - name: Kshitish Ghate
+    url: https://kshitishghate.github.io/
+    role: MIIS → MLT, CMU
+    dates: Aug 2023 – Dec 2024
+    outcome: PhD, UW CSE
+    topic: Trustworthiness and memorization in language models
+    papers:
+      - title: Personal Information Parroting in Language Models
+        venue: EACL Findings '26
+        url: https://aclanthology.org/2026.findings-eacl.45.pdf
+      - title: Evaluating Personal Information Parroting in Language Models
+        venue: NAACL TrustNLP '24

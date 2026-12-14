@@ -1,10 +1,14 @@
 <div class="news">
   {% if site.news != blank %}
     {% assign news_size = site.news | size %}
+    {% assign news_visible = site.announcements.visible | default: 5 %}
+    {% if include.limit and site.announcements.scrollable and news_size > news_visible %}
+      {% assign news_scrolls = true %}
+    {% endif %}
     <div
-      class="table-responsive"
-      {% if include.limit and site.announcements.scrollable and news_size > 3 %}
-        style="max-height: 60vw"
+      class="table-responsive{% if news_scrolls %} news-scroll{% endif %}"
+      {% if news_scrolls %}
+        data-visible="{{ news_visible }}"
       {% endif %}
     >
       <table class="table table-sm table-borderless">
@@ -28,6 +32,22 @@
         {% endfor %}
       </table>
     </div>
+    {% if news_scrolls %}
+      <script>
+        // Size the news box so exactly the first `visible` rows show; the rest scroll.
+        (function () {
+          const box = document.currentScript.previousElementSibling;
+          const fit = () => {
+            const rows = box.querySelectorAll('tr');
+            const last = rows[Number(box.dataset.visible) - 1];
+            if (last) box.style.maxHeight = last.offsetTop + last.offsetHeight + 'px'; // offsets are relative to the table, which starts at the top of the box
+          };
+          fit();
+          window.addEventListener('load', fit);
+          window.addEventListener('resize', fit);
+        })();
+      </script>
+    {% endif %}
   {% else %}
     <p>No news so far...</p>
   {% endif %}

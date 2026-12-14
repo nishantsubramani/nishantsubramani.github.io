@@ -1,0 +1,74 @@
+# Research pillars shown on the home page (_includes/research_pillars.liquid).
+# Images are drawn by bin/make_research_images.py into assets/img/research/.
+- title: Understanding Internals
+  image: internals.svg
+  alt: A magnifying glass over a language model's layers, highlighting a feature that spans several layers
+  papers:
+    - title: Model Internal Sleuthing
+      venue: ACL '26
+      url: https://arxiv.org/abs/2506.02132
+    - title: How Much Do Circuits Tell Us?
+      venue: COLM SciFM '26
+      url: https://arxiv.org/abs/2605.08348
+    - title: Persistent Effects of Lexicality
+      venue: preprint
+      url: https://arxiv.org/abs/2606.02750
+    - title: BERTology in the Modern World
+      venue: COLM Interplay '25
+      url: https://openreview.net/forum?id=FqahMD2wY8
+
+- title: Steering & Control
+  image: steering.svg
+  alt: A steering vector between two clusters of activations, pushing a new activation in the same direction
+  papers:
+    - title: Extracting Latent Steering Vectors
+      venue: ACL Findings '22
+      url: https://arxiv.org/abs/2205.05124
+    - title: Can Unconditional LMs Recover Arbitrary Sentences?
+      venue: NeurIPS '19
+      url: https://arxiv.org/abs/1907.04944
+    - title: Cross-modal Steering Vectors
+      venue: preprint
+      url: https://arxiv.org/abs/2610.36269
+    - title: Harnessing the Latent Space
+      venue: ACL BigPicture '26
+      url: https://aclanthology.org/2026.bigpicture-main.10/
+
+- title: Trust from Internals
+  image: trust.svg
+  alt: A probe reads a language model's internals; a reliability diagram shows confidence moving closer to perfect calibration
+  papers:
+    - title: MICE for CATs
+      venue: NAACL '25
+      url: https://aclanthology.org/2025.naacl-long.615/
+    - title: The ACUTE Protocol
+      venue: ICML '26
+      url: https://arxiv.org/abs/2606.07822
+    - title: LLM Microscope
+      venue: COLM Interplay '25
+      url: https://arxiv.org/abs/2510.04013
+    - title: Linear Representations of Ambiguity
+      venue: COLM ActInterp '26
+      url: https://arxiv.org/abs/2611.11838
+
+- title: Open LLM Initiatives
+  image: open-llms.svg
+  alt: An open language model with an unlocked padlock, surrounded by a ring of contributors, data, code, and weights
+  papers:
+    - title: OLMo
+      award: true
+      venue: ACL '24
+      url: https://arxiv.org/abs/2402.00838
+    - title: Dolma
+      award: true
+      venue: ACL '24
+      url: https://arxiv.org/abs/2402.00159
+    - title: BLOOM
+      venue: "'22"
+      url: https://arxiv.org/abs/2211.05100
+    - title: Quality at a Glance
+      venue: TACL '22
+      url: https://arxiv.org/abs/2103.12028
+    - title: Data Governance
+      venue: FAccT '22
+      url: https://arxiv.org/abs/2206.03216

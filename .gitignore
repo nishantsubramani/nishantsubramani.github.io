@@ -11,3 +11,6 @@ assets/libs/
 node_modules/
 vendor
 .idea
+# Local Claude Code notes and skills (kept on disk, not committed)
+CLAUDE.md
+.claude/

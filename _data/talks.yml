@@ -1,0 +1,97 @@
+# Talks, rendered by _pages/talks.md newest first within each section.
+# Source: "Invited Talks" in assets/pdf/nishantsubramani_cv.pdf.
+# type: invited | conference | lecture. date: YYYY-MM. Optional: host, host_url, slides, video.
+- date: 2026-11
+  type: invited
+  title: "Harnessing the Latent Space: From Steering Vectors to Model Calibrators for Control & Trust"
+  place: Yale University
+  host: Arman Cohan's Lab
+  host_url: https://armancohan.com/
+- date: 2026-11
+  type: lecture
+  title: "A Whirlwind Tour of Mechanistic Interpretability"
+  place: Yale University, Advances in Frontier AI Models (CPSC 4880)
+  host: Arman Cohan
+  host_url: https://armancohan.com/
+- date: 2026-08
+  type: invited
+  title: "Harnessing the Latent Space: From Steering Vectors to Model Calibrators for Control & Trust"
+  place: Brown University
+  host: Ellie Pavlick's Lab
+  host_url: https://cs.brown.edu/people/epavlick/
+- date: 2026-08
+  type: invited
+  title: "Harnessing the Latent Space: From Steering Vectors to Model Calibrators for Control & Trust"
+  place: Boston University
+  host: Aaron Mueller's Lab
+  host_url: https://aaronmueller.github.io/
+- date: 2026-08
+  type: invited
+  title: "Harnessing the Latent Space: From Steering Vectors to Model Calibrators for Control & Trust"
+  place: Northeastern University
+  host: David Bau's Lab
+  host_url: https://baulab.info/
+- date: 2026-06
+  type: invited
+  title: "Operationalizing Model Internals for Confidence Estimation"
+  place: Stanford University, SAIL Interpretability Reading Group
+  host: Chris Potts's Lab
+  host_url: https://web.stanford.edu/~cgpotts/
+- date: 2026-04
+  type: conference
+  title: "The ACUTE Protocol"
+  place: CMU LTI Student Research Symposium
+- date: 2026-03
+  type: conference
+  title: "Personal Information Parroting in Language Models"
+  place: EACL 2026 (virtual)
+- date: 2026-02
+  type: invited
+  title: "Operationalizing Model Internals for Confidence Estimation"
+  place: University of Utah, Kahlert School of Computing
+  host: Vivek Srikumar's Lab
+  host_url: https://svivek.com/
+- date: 2025-04
+  type: conference
+  title: "MICE for CATs: Model-Internal Confidence Estimation for Calibrating Agents with Tools"
+  place: CMU LTI Student Research Symposium
+- date: 2023-11
+  type: invited
+  title: "Steering Vectors: An Alternative Way to Steer Language Models"
+  place: Ontario Tech University (virtual)
+  host: Annie En-Shiun Lee's Lab
+  host_url: https://www.cs.toronto.edu/~ealee/
+- date: 2022-05
+  type: conference
+  title: "Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets"
+  place: ACL 2022, Dublin
+- date: 2021-07
+  type: invited
+  title: "Fantastic Continuous-valued Sentence Representations and How to Find Them"
+  place: USC ISI NLP Seminar (virtual)
+  host: ISI Natural Language Group
+  host_url: https://www.isi.edu/research-groups-nlg/
+  video: https://www.youtube.com/watch?v=pCKBSPDenpc
+- date: 2020-12
+  type: conference
+  title: "A Survey of Deep Learning Approaches for OCR and Document Understanding"
+  place: NeurIPS 2020 MLRSA Workshop (virtual)
+- date: 2020-03
+  type: invited
+  title: "Can Unconditional Language Models Recover Arbitrary Sentences?"
+  place: SRI International, Menlo Park
+  host: STAR Lab
+  host_url: https://www.sri.com/research/information-computing-sciences/speech-technology-research-lab/
+- date: 2024-02
+  type: lecture
+  title: "Model Interpretability"
+  place: Carnegie Mellon University, Advanced NLP (11-711)
+  host: Graham Neubig
+  host_url: https://www.phontron.com/
+  video: https://www.youtube.com/watch?v=c4UwOq2J9mQ&list=PL8PYTP1V4I8DZprnWryM4nR8IZl1ZXDjg&index=13
+- date: 2018-02
+  type: lecture
+  title: "Deep Learning Fundamentals for NLU"
+  place: NYU, Natural Language Understanding and Computational Semantics (DS-GA 1012)
+  host: Sam Bowman
+  host_url: https://sleepinyourhat.github.io/

@@ -1,0 +1,30 @@
+{% assign talks = site.data.talks | where: 'type', include.type | sort: 'date' | reverse %}
+<table class="table table-sm table-borderless talk-table">
+  {% for talk in talks %}
+    <tr>
+      <th scope="row">{{ talk.date | append: '-01' | date: '%b %Y' }}</th>
+      <td>
+        <div class="talk-venue">
+          {{ talk.place -}}
+          {%- if talk.host -%}
+            ,
+            {% if talk.host_url -%}
+              <a href="{{ talk.host_url }}">{{ talk.host }}</a>
+            {%- else -%}
+              {{- talk.host -}}
+            {%- endif %}
+          {%- endif %}
+        </div>
+        <div class="talk-title">
+          {{ talk.title -}}
+          {%- if talk.slides %}
+            · <a href="{{ talk.slides }}">slides</a>
+          {%- endif -%}
+          {%- if talk.video %}
+            · <a href="{{ talk.video }}">video</a>
+          {%- endif %}
+        </div>
+      </td>
+    </tr>
+  {% endfor %}
+</table>
