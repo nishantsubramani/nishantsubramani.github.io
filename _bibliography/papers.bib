@@ -1,5 +1,34 @@
 ---
 ---
+@article{li-subramani-2026-circuits-consistency-specificity,
+  title={How Much Do Circuits Tell Us? Measuring the Consistency and Specificity of Language Model Circuits},
+  author={Michael Li and Nishant Subramani},
+  journal={ICLR},
+  year={2027},
+  url={https://arxiv.org/abs/2605.08348},
+  bibtex_show = {},
+  abbr = "ICLR",
+  workshop = {COLM (SciFM)},
+  selected = {},
+  paper_link = {https://arxiv.org/abs/2605.08348},
+  preview = {circuit_consistency_specificity.png},
+  abstract = {The circuits framework in mechanistic interpretability aims to identify causally important sparse subgraphs of model components, typically evaluated by measuring necessity and sufficiency. We measure circuit reuse, the proportion of components shared across per-example circuits within a task, and investigate two less-studied properties of this: consistency, the recurrence of components within a task, and specificity, their uniqueness to a task. Using edge attribution patching across six tasks and seven models, we find that within-task reuse is high and that shared components are necessary for task performance, with ablations causing up to ∼100% relative accuracy drops. However, circuits turn out not to be task-specific: ablating one task's circuit damages another task's performance about as much as that task's own circuit does. We discover that this is due to substantial overlap between circuits across tasks, which are causally important for performance. Some circuits do contain a smaller set of task-specific components, but these account for only a modest portion of circuit performance. Overall, our findings suggest that while circuit discovery at the level of attention heads and MLP layers identifies important components, their lack of task-specificity raises questions about the degree to which circuits can support targeted understanding and intervention on model behavior.},
+}
+
+@article{zeng-etal-2026-cross-modal-steering,
+  title={Cross-modal Steering Vectors Exist Across Both Image and Text Generation},
+  author={Donghao Zeng and Nishant Subramani and Tamar Rott Shaham and Benno Krojer},
+  journal={ICLR},
+  year={2027},
+  url={https://arxiv.org/abs/2610.36269},
+  bibtex_show = {},
+  abbr = "ICLR",
+  selected = {},
+  paper_link = {https://arxiv.org/abs/2610.36269},
+  preview = {cross_modal_steering.png},
+  abstract = {Are concepts and mechanisms unified across modalities in current AI models, or instead implemented separately for each one? We operationalize this broad question of modality unification by studying cross-modal steering: 1) finding vectors that successfully steer generation on tokens of one modality, which then 2) transfer zero-shot to steer generation when added to tokens of another modality. Our study goes beyond simple correlational alignment (e.g. representational similarity) because steering is fundamentally causal. We study cross-modal steering in several unified multimodal models (UMMs), since they possess shared parameters for language and image generation, focusing on these two modalities. Across diverse steered concepts such as emotion and object size, we show that steering vectors transfer zero-shot in both directions (text-to-image & image-to-text). Even for concepts that are highly unique to one modality (e.g. formal vs. colloquial language), steering vectors often induce a consistent, interpretable effect in the other modality, such as formal clothing and design. This transfer has a geometric signature too: despite a clear modality gap separating text and image representations, steering vectors with strong cross-modal transferability tend to point in similar directions for the same concept. Our findings shed light on how vision and language interact inside unified multimodal models and point towards more general, modality-agnostic approaches for controlling their behavior.},
+}
+
 @article{carbo-etal-2026-identifiability-hierarchy,
   title={An Identifiability Hierarchy for Mechanistic Interpretability: Interpretability Claims Live at Different Levels of Identifiability},
   author={Alessa Carbo and Eric Nalisnick and Nishant Subramani},
@@ -12,20 +41,6 @@
   paper_link = {},
   preview = {},
   abstract = {},
-}
-
-@article{zeng-etal-2026-cross-modal-steering,
-  title={Cross-modal Steering Vectors Exist Across Both Image and Text Generation},
-  author={Donghao Zeng and Nishant Subramani and Tamar Rott Shaham and Benno Krojer},
-  journal={Under Review},
-  year={2026},
-  url={https://arxiv.org/abs/2610.36269},
-  bibtex_show = {},
-  abbr = "Under Review",
-  selected = {},
-  paper_link = {https://arxiv.org/abs/2610.36269},
-  preview = {cross_modal_steering.png},
-  abstract = {Are concepts and mechanisms unified across modalities in current AI models, or instead implemented separately for each one? We operationalize this broad question of modality unification by studying cross-modal steering: 1) finding vectors that successfully steer generation on tokens of one modality, which then 2) transfer zero-shot to steer generation when added to tokens of another modality. Our study goes beyond simple correlational alignment (e.g. representational similarity) because steering is fundamentally causal. We study cross-modal steering in several unified multimodal models (UMMs), since they possess shared parameters for language and image generation, focusing on these two modalities. Across diverse steered concepts such as emotion and object size, we show that steering vectors transfer zero-shot in both directions (text-to-image & image-to-text). Even for concepts that are highly unique to one modality (e.g. formal vs. colloquial language), steering vectors often induce a consistent, interpretable effect in the other modality, such as formal clothing and design. This transfer has a geometric signature too: despite a clear modality gap separating text and image representations, steering vectors with strong cross-modal transferability tend to point in similar directions for the same concept. Our findings shed light on how vision and language interact inside unified multimodal models and point towards more general, modality-agnostic approaches for controlling their behavior.},
 }
 
 @article{benson-2026-nlp-interdisciplinary,
@@ -83,20 +98,6 @@
   paper_link = {https://arxiv.org/abs/2611.11838},
   preview = {ambiguity_confidence.png},
   abstract = {As language models (LMs) are increasingly deployed in downstream applications, accurately estimating their likelihood of success on a given example is critical. However, confidence estimates from LMs are poor predictors of their likelihood of success. Accurate confidence estimation is linked in part to the detection of aleatoric uncertainty; we hypothesize that LMs possess representations of at least some aspects of this uncertainty in the form of representations of the inherent ambiguity of the input. Using difference-in-means on minimal pairs of ambiguous and unambiguous sentences, we derive ambiguity representations in LM activations, and find that steering with them selectively (albeit weakly) modulates LMs' judgments of the input's ambiguity. We then propose DART, a fine-tuning method that encourages updates to lie within the span of the ambiguity directions, and penalizes changes to the LM activations outside of this subspace. DART greatly improves calibration, encodes these improvements into the model parameters, and maintains model accuracy on multiple-choice and generative QA tasks.},
-}
-
-@article{li-subramani-2026-circuits-consistency-specificity,
-  title={How Much Do Circuits Tell Us? Measuring the Consistency and Specificity of Language Model Circuits},
-  author={Michael Li and Nishant Subramani},
-  journal={COLM (SciFM)},
-  year={2026},
-  url={https://arxiv.org/abs/2605.08348},
-  bibtex_show = {},
-  abbr = "COLM (SciFM)",
-  selected = {},
-  paper_link = {https://arxiv.org/abs/2605.08348},
-  preview = {circuit_consistency_specificity.png},
-  abstract = {The circuits framework in mechanistic interpretability aims to identify causally important sparse subgraphs of model components, typically evaluated by measuring necessity and sufficiency. We measure circuit reuse, the proportion of components shared across per-example circuits within a task, and investigate two less-studied properties of this: consistency, the recurrence of components within a task, and specificity, their uniqueness to a task. Using edge attribution patching across six tasks and seven models, we find that within-task reuse is high and that shared components are necessary for task performance, with ablations causing up to ∼100% relative accuracy drops. However, circuits turn out not to be task-specific: ablating one task's circuit damages another task's performance about as much as that task's own circuit does. We discover that this is due to substantial overlap between circuits across tasks, which are causally important for performance. Some circuits do contain a smaller set of task-specific components, but these account for only a modest portion of circuit performance. Overall, our findings suggest that while circuit discovery at the level of attention heads and MLP layers identifies important components, their lack of task-specificity raises questions about the degree to which circuits can support targeted understanding and intervention on model behavior.},
 }
 
 @article{mehta-etal-2026-defragmenting,

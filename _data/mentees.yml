@@ -13,7 +13,7 @@ current:
         venue: ACL '26
         url: https://arxiv.org/abs/2506.02132
       - title: How Much Do Circuits Tell Us?
-        venue: COLM SciFM '26
+        venue: ICLR '27
         note: oral; Best Paper, CMU LTI SRS
         url: https://arxiv.org/abs/2605.08348
       - title: BERTology in the Modern World
